@@ -1,1 +1,22 @@
-bash: $: command not found
+
+> signal-watch@0.1.0 verify:assets
+> node scripts/verify-assets.mjs
+
+PASS README.md
+PASS adapter-reset.example.js
+PASS criterion-registry.json
+PASS fixture-manifest.json
+PASS fixture.schema.json
+PASS fixtures/auth-401.json
+PASS fixtures/normal-d1-a.json
+PASS fixtures/normal-d1-b.json
+PASS fixtures/normal-d2.json
+PASS fixtures/offline.json
+PASS fixtures/rate-429.json
+PASS fixtures/recover-d2.json
+PASS fixtures/schema-break.json
+PASS fixtures/timeout.json
+PASS normalized-reading.schema.json
+PASS public-contract.json
+PASS reading-status.schema.json
+17/17 verified
