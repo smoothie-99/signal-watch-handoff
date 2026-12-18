@@ -1,0 +1,22 @@
+
+> signal-watch@0.1.0 verify:assets
+> node scripts/verify-assets.mjs
+
+FAIL README.md
+FAIL adapter-reset.example.js
+FAIL criterion-registry.json
+FAIL fixture-manifest.json
+FAIL fixture.schema.json
+FAIL fixtures/auth-401.json
+FAIL fixtures/normal-d1-a.json
+FAIL fixtures/normal-d1-b.json
+FAIL fixtures/normal-d2.json
+FAIL fixtures/offline.json
+FAIL fixtures/rate-429.json
+FAIL fixtures/recover-d2.json
+FAIL fixtures/schema-break.json
+FAIL fixtures/timeout.json
+FAIL normalized-reading.schema.json
+FAIL public-contract.json
+FAIL reading-status.schema.json
+0/17 verified
