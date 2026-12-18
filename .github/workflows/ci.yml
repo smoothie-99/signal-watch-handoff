@@ -21,8 +21,13 @@ jobs:
           cache: npm
       - run: npm ci
       - run: node --test tests/*.test.js
+      - run: node --test tests/t05/freshness.test.mjs
       - run: npm run verify:assets
       - run: npm run build
+      - name: Verify public report is built
+        run: |
+          test -f dist/index.html
+          test -f dist/report.html
       - run: npm audit --audit-level=high
       - name: Check tracked environment files
         run: |

@@ -49,3 +49,11 @@ Vercel Vite 프리셋, npm ci, npm run build, dist. Production 환경에 서버 
 
 ## 원본 자산
 `fixtures/aleph-t04/`의 공식 파일은 변경하지 않는다. 출처: [Open-Meteo](https://open-meteo.com/).
+
+## T05 공개 블라인드 비교 보고서
+- 배포 후 `/report.html`에서 AI A/B 고정 검사 10개, 인수인계 버전, 실제 검사 증적, 작업 사용량 및 측정 한계를 확인한다.
+- 기존 대시보드 화면 하단의 `T05 공개 비교 보고서` 링크로 이동할 수 있다.
+- Vite 멀티페이지 빌드에 `index.html`과 `report.html`을 모두 등록한다.
+- 보고서 스타일은 `report.css`로 분리해 기존 Vercel CSP의 `style-src 'self'`를 준수한다.
+- 본문 링크는 AI A/B의 고정 커밋을 참조하며, 공개 보고서에서 실제 모델·서비스 이름을 노출하지 않는다.
+- 실행 결과·개인정보·비밀값은 커밋 증적과 배포 전 검증 결과를 기준으로 확인한다.
