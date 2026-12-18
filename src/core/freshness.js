@@ -5,6 +5,12 @@ function result(state, value = null, ageSeconds = null) {
 }
 
 function parseTime(value) {
+  if (typeof value === 'number') {
+    return Number.isFinite(value) ? value : NaN;
+  }
+  if (value instanceof Date) {
+    return value.getTime();
+  }
   if (typeof value !== 'string' || value.trim() === '') {
     return NaN;
   }
