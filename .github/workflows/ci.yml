@@ -28,6 +28,7 @@ jobs:
         run: |
           test -f dist/index.html
           test -f dist/report.html
+          grep -q '같은 검사, 다른 AI' dist/report.html
       - run: npm audit --audit-level=high
       - name: Check tracked environment files
         run: |
